@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TcpSocketTutorial.Console/TcpSocketTutorial.Console.csproj" />
+  <Project Path="TcpSocketTutorial.Core/TcpSocketTutorial.Core.csproj" />
+  <Project Path="TcpSocketTutorial.Gui/TcpSocketTutorial.Gui.csproj" />
+</Solution>

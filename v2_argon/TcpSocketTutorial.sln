@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpSocketTutorial.Core", "TcpSocketTutorial.Core\TcpSocketTutorial.Core.csproj", "{D9CBE7DB-851F-4A6C-B10C-702FBC8FEBC8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpSocketTutorial.Gui", "TcpSocketTutorial.Gui\TcpSocketTutorial.Gui.csproj", "{6503033E-BE90-4BF4-BDB6-2965DD5AC95C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpSocketTutorial.Console", "TcpSocketTutorial.Console\TcpSocketTutorial.Console.csproj", "{B5E96924-E17C-4BC2-BCDB-672B49755C51}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D9CBE7DB-851F-4A6C-B10C-702FBC8FEBC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9CBE7DB-851F-4A6C-B10C-702FBC8FEBC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9CBE7DB-851F-4A6C-B10C-702FBC8FEBC8}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{D9CBE7DB-851F-4A6C-B10C-702FBC8FEBC8}.Debug|x64.Build.0 = Debug|Any CPU
+		{D9CBE7DB-851F-4A6C-B10C-702FBC8FEBC8}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{D9CBE7DB-851F-4A6C-B10C-702FBC8FEBC8}.Debug|x86.Build.0 = Debug|Any CPU
+		{D9CBE7DB-851F-4A6C-B10C-702FBC8FEBC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9CBE7DB-851F-4A6C-B10C-702FBC8FEBC8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9CBE7DB-851F-4A6C-B10C-702FBC8FEBC8}.Release|x64.ActiveCfg = Release|Any CPU
+		{D9CBE7DB-851F-4A6C-B10C-702FBC8FEBC8}.Release|x64.Build.0 = Release|Any CPU
+		{D9CBE7DB-851F-4A6C-B10C-702FBC8FEBC8}.Release|x86.ActiveCfg = Release|Any CPU
+		{D9CBE7DB-851F-4A6C-B10C-702FBC8FEBC8}.Release|x86.Build.0 = Release|Any CPU
+		{6503033E-BE90-4BF4-BDB6-2965DD5AC95C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6503033E-BE90-4BF4-BDB6-2965DD5AC95C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6503033E-BE90-4BF4-BDB6-2965DD5AC95C}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{6503033E-BE90-4BF4-BDB6-2965DD5AC95C}.Debug|x64.Build.0 = Debug|Any CPU
+		{6503033E-BE90-4BF4-BDB6-2965DD5AC95C}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{6503033E-BE90-4BF4-BDB6-2965DD5AC95C}.Debug|x86.Build.0 = Debug|Any CPU
+		{6503033E-BE90-4BF4-BDB6-2965DD5AC95C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6503033E-BE90-4BF4-BDB6-2965DD5AC95C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6503033E-BE90-4BF4-BDB6-2965DD5AC95C}.Release|x64.ActiveCfg = Release|Any CPU
+		{6503033E-BE90-4BF4-BDB6-2965DD5AC95C}.Release|x64.Build.0 = Release|Any CPU
+		{6503033E-BE90-4BF4-BDB6-2965DD5AC95C}.Release|x86.ActiveCfg = Release|Any CPU
+		{6503033E-BE90-4BF4-BDB6-2965DD5AC95C}.Release|x86.Build.0 = Release|Any CPU
+		{B5E96924-E17C-4BC2-BCDB-672B49755C51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5E96924-E17C-4BC2-BCDB-672B49755C51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5E96924-E17C-4BC2-BCDB-672B49755C51}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{B5E96924-E17C-4BC2-BCDB-672B49755C51}.Debug|x64.Build.0 = Debug|Any CPU
+		{B5E96924-E17C-4BC2-BCDB-672B49755C51}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{B5E96924-E17C-4BC2-BCDB-672B49755C51}.Debug|x86.Build.0 = Debug|Any CPU
+		{B5E96924-E17C-4BC2-BCDB-672B49755C51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5E96924-E17C-4BC2-BCDB-672B49755C51}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5E96924-E17C-4BC2-BCDB-672B49755C51}.Release|x64.ActiveCfg = Release|Any CPU
+		{B5E96924-E17C-4BC2-BCDB-672B49755C51}.Release|x64.Build.0 = Release|Any CPU
+		{B5E96924-E17C-4BC2-BCDB-672B49755C51}.Release|x86.ActiveCfg = Release|Any CPU
+		{B5E96924-E17C-4BC2-BCDB-672B49755C51}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
