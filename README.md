@@ -1,5 +1,13 @@
 # socket_cs_vibe — C# TCP 소켓 통신 학습 저장소
 
+![v2_argon WinForms 실습 워크벤치: 서버·클라이언트 패널과 실시간 패킷 인스펙터](v2_argon/screenshot/스크린샷%202026-12-04%20195826.png)
+
+*v2_argon `TcpSocketTutorial.Gui`: 한 창에서 서버(좌)와 클라이언트(우)를 함께 제어하고, 하단 인스펙터에서 송수신 바이트를 Hex로 확인합니다.*
+
+![v2_argon 콘솔 튜토리얼 메뉴: Step 1~4와 자동 시연](v2_argon/screenshot/스크린샷%202026-12-04%20195548.png)
+
+*v2_argon `TcpSocketTutorial.Console`: Step 1~4 실습을 메뉴에서 고르거나 전체 자동 시연을 실행합니다.*
+
 C#으로 TCP 소켓 통신을 단계별로 익히기 위한 예제 모음입니다. 구현 세대가 다른 두 폴더로 나뉩니다.
 
 | 폴더 | 한 줄 요약 | 런타임 | 소켓 방식 |
